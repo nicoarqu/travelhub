@@ -1,4 +1,5 @@
 import './App.css'
+import destinations from "./data/destinations";
 
 function App() {
 
@@ -25,17 +26,17 @@ function App() {
       <main>
         <div className="container">
           <h2>Destinos para inspirarte</h2>
-          <p>Más adelante mostraremos aquí tarjetas con destinos obtenidos de una API.</p>
+          <p>Explora algunos de los destinos más populares y encuentra inspiración para tu próximo viaje.</p>
         </div>
         <div className="destinations">
-          <article className="destination-card">
-            <img src="destino-1.png" alt="Destino 1" className="image" />
-            Destino 1
+          {destinations.map((destination) => (
+          <article className="destination-card" key={destination.id}>
+            <img src={destination.image} alt={destination.name} className="image" />
+            <h3>{destination.name}</h3>
+            <p>{destination.country}</p>
+            <p>{destination.description}</p>
           </article>
-          <article className="destination-card">
-            <img src="destino-2.png" alt="Destino 2" className="image" />
-            Destino 2
-          </article>
+           ))}
         </div>
       </main>
     </>
