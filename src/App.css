@@ -54,7 +54,7 @@ main {
 }
 
 .destination-card {
-  padding: 20px;
+  padding: 10px 0 20px 0;
   border: 1px solid #e5e4e7;
   border-radius: 12px;
 }
@@ -64,6 +64,20 @@ main {
   height: 180px;
   object-fit: cover;
   display: block;
+}
+
+.destination-card h3,
+.destination-card p {
+  margin-inline: 16px;
+}
+
+.destination-card h3 {
+  margin-top: 12px;
+  margin-bottom: 8px;
+}
+
+.destination-card p:last-child {
+  margin-bottom: 16px;
 }
 
 @media (max-width: 600px) {
