@@ -1,5 +1,7 @@
 import './App.css'
 import destinations from "./data/destinations";
+import CountriesPage from './pages/countries';
+import { getCountries } from './services/countries';
 
 function App() {
 
@@ -38,6 +40,7 @@ function App() {
           </article>
            ))}
         </div>
+        <CountriesPage></CountriesPage>
       </main>
     </>
   )
