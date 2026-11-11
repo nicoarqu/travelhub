@@ -6,7 +6,7 @@ const apiUrl: string = import.meta.env.VITE_COUNTRIES_API_URL;
 export async function getCountries(): Promise<Country[]> {
     // Tu implementación
     const response = await fetch(
-        `${apiUrl}/countries/v5?limit=100&fields=uuid,names,capitals,region,subregion,population,flag`,
+        `${apiUrl}/countries/v5?limit=150`,
         {
             headers: {
                 Authorization: `Bearer ${apiKey}`,
@@ -34,7 +34,7 @@ export async function getCountries(): Promise<Country[]> {
         region: country.region,
         subregion: country.subregion,
         population: country.population,
-        flag: country.flag.url_svg ? country.flag.url_svg : undefined,
+        flag: country.flag?.url_svg || undefined,
     }));
     return mappedCountries;
     //
