@@ -45,7 +45,9 @@ main {
   padding: 32px 20px;
 }
 
-.destinations {
+/* Grid de destinos y países */
+.destinations,
+.countries-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
@@ -53,12 +55,15 @@ main {
   margin: 24px auto 0;
 }
 
-.destination-card {
-  padding: 10px 0 20px 0;
+/* Tarjetas */
+.destination-card,
+.country-card {
   border: 1px solid #e5e4e7;
   border-radius: 12px;
+  overflow: hidden;
 }
 
+/* Fotografías de destinos */
 .destination-card img.image {
   width: 100%;
   height: 180px;
@@ -66,26 +71,70 @@ main {
   display: block;
 }
 
+/* Banderas de países */
+.country-card img.image {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  display: block;
+  padding: 12px;
+}
+
+/* Contenido de las tarjetas */
 .destination-card h3,
-.destination-card p {
+.destination-card p,
+.country-card h3,
+.country-card p {
   margin-inline: 16px;
 }
 
-.destination-card h3 {
+.destination-card h3,
+.country-card h3 {
   margin-top: 12px;
   margin-bottom: 8px;
 }
 
-.destination-card p:last-child {
+.destination-card p:last-child,
+.country-card p:last-child {
   margin-bottom: 16px;
 }
 
+.busqueda {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  max-width: 800px;
+  margin: 24px auto;
+}
+
+.busqueda input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #dcdce1;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.busqueda select {
+  padding: 12px;
+  border: 1px solid #dcdce1;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: white;
+}
+
+
 @media (max-width: 600px) {
-  .destinations {
+  .destinations, .countries-grid {
     grid-template-columns: 1fr;
   }
 
   .hero {
     padding: 32px 0;
+  }
+  .busqueda {
+    flex-direction: column;
+    align-items: stretch;
   }
 }
