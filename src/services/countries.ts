@@ -6,7 +6,7 @@ const apiUrl: string = import.meta.env.VITE_COUNTRIES_API_URL;
 export async function getCountries(): Promise<Country[]> {
     // Tu implementación
     const response = await fetch(
-        `${apiUrl}/countries/v5?limit=150`,
+        `${apiUrl}/countries/v5?limit=100`,
         {
             headers: {
                 Authorization: `Bearer ${apiKey}`,
@@ -24,7 +24,6 @@ export async function getCountries(): Promise<Country[]> {
         );
     }
     const data = await response.json();
-    // const countries = data.data.objects;
     console.log("Respuesta de la API:", data);
     const countries: any[] = data.data.objects;
     const mappedCountries: Country[] = countries.map((country: any) => ({

@@ -1,6 +1,7 @@
 import './App.css'
 import { Routes, Route, Link } from 'react-router-dom';
 import CountriesPage from './pages/countries';
+import CountryPage from './pages/country';
 import HomePage from './pages/homePage';
 
 function App() {
@@ -25,6 +26,7 @@ function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/countries" element={<CountriesPage />} />
+        <Route path="/countries/:id" element={<CountryPage />} />
       </Routes>
     </>
   )

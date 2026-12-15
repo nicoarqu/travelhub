@@ -124,6 +124,52 @@ main {
   background-color: white;
 }
 
+/* Detalles del país */
+.country-detail {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.country-detail-card {
+  background: white;
+  border: 1px solid #e5e4e7;
+  border-radius: 16px;
+  padding: 32px;
+  text-align: center;
+}
+
+.country-detail-flag {
+  width: 100%;
+  max-width: 350px;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+.country-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.country-info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  background: #f7f7f9;
+  border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+  .country-info {
+    grid-template-columns: 1fr;
+  }
+
+  .country-detail-card {
+    padding: 20px;
+  }
+}
 
 @media (max-width: 600px) {
   .destinations, .countries-grid {
