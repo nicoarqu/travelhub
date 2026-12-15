@@ -3,6 +3,7 @@ import { Routes, Route, Link } from 'react-router-dom';
 import CountriesPage from './pages/countries';
 import CountryPage from './pages/country';
 import HomePage from './pages/homePage';
+import NotFound from './pages/notFound';
 
 function App() {
 
@@ -27,6 +28,7 @@ function App() {
         <Route path="/" element={<HomePage />} />
         <Route path="/countries" element={<CountriesPage />} />
         <Route path="/countries/:id" element={<CountryPage />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </>
   )
