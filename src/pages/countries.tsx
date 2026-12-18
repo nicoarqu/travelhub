@@ -10,6 +10,7 @@ export default function CountriesPage() {
   const [error, setError] = useState<string | null>(null);
   const [search, setSearch] = useState("");
   const [selectedRegion, setSelectedRegion] = useState("All");
+  const [favorites, setFavorites] = useState<string[]>([]);
   // useEffect para llamar a getCountries()
   useEffect(() => {
     async function loadCountries() {
@@ -81,7 +82,7 @@ export default function CountriesPage() {
       // Grid de tarjetas
       <div className="countries-grid">
         {filteredCountries.map((country) => (
-          <CountryCard key={country.id} country={country} />
+          <CountryCard key={country.id} country={country} favorites={favorites} setFavorites={setFavorites} />
         ))}
       </div>
       )}
